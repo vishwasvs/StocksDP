@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "compile and run",
+      "type": "shell",
+<<<<<<< HEAD
+      "command": "javac HouseRobber.java && java HouseRobber < Input.txt > output.txt",
+=======
+      "command": "javac BuyAndSellWIthFee.java && java BuyAndSellWIthFee < Input.txt > output.txt",
+>>>>>>> d52a826 (stocks problems)
+      "options": {
+        "shell": {
+          "executable": "cmd.exe",
+          "args": ["/c"]
+        }
+      },
+      "presentation": {
+        "reveal": "never",
+        "panel": "shared"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
